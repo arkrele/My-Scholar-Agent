@@ -1,0 +1,41 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.8
+langchain-core>=0.1.30
+langgraph>=0.0.26
+streamlit>=1.32.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Model and AI dependencies
+torch>=2.0.0
+transformers>=4.30.0
+peft>=0.4.0
+bitsandbytes>=0.39.0
+openai>=1.0.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+jieba>=0.42.1
+pillow>=10.0.0
+
+# Vector database
+qdrant-client>=1.6.0
+faiss-cpu>=1.8.0
+
+# Search and retrieval
+arxiv>=2.1.0
+rank_bm25>=0.2.2
+
+# API and web
+fastapi>=0.104.0
+uvicorn>=0.23.2
+httpx>=0.25.0
+
+# Development and utilities
+black>=23.0.0
+mypy>=1.5.0
+flake8>=6.0.0
+pytest>=7.4.0
+python-multipart>=0.0.6
